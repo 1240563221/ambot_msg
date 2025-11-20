@@ -1,8 +1,13 @@
 cmake_minimum_required(VERSION 3.8)
 project(ambot_msg)
 
-# 启用C++14编译选项
-add_compile_options(-std=c++14)
+
+# 分别设置C和C++编译选项
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_STANDARD 14)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
 
 # 查找ament依赖项
 find_package(ament_cmake REQUIRED)
