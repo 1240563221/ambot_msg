@@ -1,0 +1,12 @@
+int8 motion_mode 
+int8 gait 
+float32 vx 
+float32 vy 
+float32 wx 
+float32 wy 
+float32 wz 
+float32 roll 
+float32 pitch 
+float32 yaw 
+float32 body_height 
+float32 swing_height 
